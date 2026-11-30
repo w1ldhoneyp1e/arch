@@ -1,0 +1,25 @@
+flowchart TB
+    C[Клиент: поиск и карта]
+    AR[AR-компонент клиента]
+    C --- AR
+    subgraph B[Backend — модульный монолит]
+        API[API]
+        subgraph CORE[Основные модули backend]
+            PS[Pet Search]
+            SA[Search Activity]
+            GS[Geo Search]
+            RW[Rewards]
+            MO[Moderation]
+        end
+        subgraph AUX[Вспомогательные модули]
+            ID[Identity]
+            ME[Media]
+            NO[Notifications]
+            AD[Advertising]
+        end
+        API --- CORE
+        API --- AUX
+    end
+    C --> API
+    AR -->|геоданные| API
+    RW --> PP[Платёжный провайдер]
