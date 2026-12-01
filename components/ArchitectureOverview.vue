@@ -7,7 +7,7 @@ const groups = [
   { title: 'Поддержка', names: ['Identity', 'Moderation', 'Messaging', 'Notifications'] },
 ]
 const aiNodes = [
-  { x: 30, y: 65, title: 'Pet Search', desc: 'Профили питомцев' },
+  { x: 30, y: 65, title: 'Pet Search', desc: 'Задания на индексацию' },
   { x: 310, y: 65, title: 'Media', desc: 'Фото для индексации' },
   { x: 30, y: 225, title: 'Geo Search', desc: 'Географические признаки' },
   { x: 310, y: 225, title: 'Notifications', desc: 'Уведомление и email' },
@@ -24,7 +24,7 @@ const aiNodes = [
       <text class="name" :x="node.x+113" :y="node.y+24">{{ node.title }}</text>
       <text class="detail" :x="node.x+113" :y="node.y+43">{{ node.desc }}</text>
     </g>
-    <path class="connection" d="M208 145 V134 H143 V123" marker-end="url(#ai-arrow)" />
+    <path class="connection" d="M143 123 V134 H208 V145" marker-end="url(#ai-arrow)" />
     <path class="connection" d="M364 145 V134 H423 V123" marker-end="url(#ai-arrow)" />
     <path class="connection" d="M208 205 V215 H143 V225" marker-end="url(#ai-arrow)" />
     <path class="connection" d="M364 205 V215 H423 V225" marker-end="url(#ai-arrow)" />
