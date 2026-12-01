@@ -1,18 +1,15 @@
 {
-  "name": "architectury-slides",
+  "name": "fluffymon-architecture",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "slidev",
-    "build": "slidev build",
-    "export": "slidev export"
+    "dev": "slidev slides.md",
+    "build": "slidev build slides.md",
+    "export": "slidev export slides.md"
   },
-  "devDependencies": {
-    "@slidev/cli": "53.0.0",
-    "@slidev/theme-default": "0.25.0",
+  "dependencies": {
+    "@slidev/cli": "53.1.0",
+    "@slidev/types": "53.1.0",
     "vue": "^3.5.0"
-  },
-  "engines": {
-    "node": ">=22.12.0"
   }
 }
