@@ -50,7 +50,7 @@ const aiNodes = [
     <g v-for="(group, i) in groups" :key="group.title" :transform="`translate(${24+i*210},88)`">
       <text class="group-title" x="0" y="17">{{ group.title }}</text>
       <g v-for="(name,j) in group.names" :key="name" :transform="`translate(0,${28+j*32})`">
-        <rect :class="['AI Matching','Funding Campaigns','Rewards'].includes(name) ? 'emphasis' : 'node'" width="202" height="27" />
+        <rect class="node" width="202" height="27" />
         <text class="module-name" x="101" y="18">{{ name }}</text>
       </g>
     </g>
@@ -72,9 +72,9 @@ const aiNodes = [
     <text class="name" x="206" y="138">Business Application</text>
     <text class="detail" x="206" y="156">Все бизнес-модули</text>
     <text class="detail" x="206" y="194">Собственные CPU / RAM</text>
-    <rect class="boundary" x="506" y="77" width="344" height="132" />
+    <rect class="emphasis" x="506" y="77" width="344" height="132" />
     <text class="heading" x="523" y="101">Inference Server</text>
-    <rect class="emphasis" x="523" y="114" width="310" height="58" />
+    <rect class="node" x="523" y="114" width="310" height="58" />
     <text class="name" x="678" y="138">ML Inference</text>
     <text class="detail" x="678" y="156">Предобученная модель</text>
     <text class="detail" x="678" y="194">Отдельные мощности CPU / GPU</text>
