@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="625" viewBox="0 0 1160 625" role="img">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#52645b"/></marker></defs>
+<rect width="1160" height="625" fill="#fafaf7"/>
+<g font-family="Arial, DejaVu Sans, sans-serif" fill="#24312a">
+<rect x="405" y="14" width="350" height="54" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="580.0" y="46.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Мобильный / веб-клиент</text>
+<path d="M580 68 V101" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="20" y="101" width="1120" height="315" rx="5" fill="#eef2ed" stroke="#48735c" stroke-width="1.4"/>
+<text x="40" y="126" font-size="19" font-weight="600" text-anchor="start" fill="#225d49">Backend · модульный монолит</text>
+<rect x="40" y="141" width="1080" height="39" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="580" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">API</text>
+<rect x="40" y="195" width="258" height="203" rx="4" fill="#fafaf7" stroke="#bec9c0" stroke-width="1.4"/>
+<text x="52" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Поиск</text>
+<rect x="52" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="169.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Pet Search</text>
+<rect x="52" y="268" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="169.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Search Activity</text>
+<rect x="52" y="308" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="169.0" y="329.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Geo Search</text>
+<rect x="314" y="195" width="258" height="203" rx="4" fill="#fafaf7" stroke="#bec9c0" stroke-width="1.4"/>
+<text x="326" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Идентификация и медиа</text>
+<rect x="326" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="443.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">AI Matching</text>
+<rect x="326" y="268" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="443.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Media</text>
+<rect x="588" y="195" width="258" height="203" rx="4" fill="#fafaf7" stroke="#bec9c0" stroke-width="1.4"/>
+<text x="600" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Финансирование</text>
+<rect x="600" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="717.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Advertising</text>
+<rect x="600" y="268" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="717.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Funding Campaigns</text>
+<rect x="600" y="308" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="717.0" y="329.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Rewards</text>
+<rect x="862" y="195" width="258" height="203" rx="4" fill="#fafaf7" stroke="#bec9c0" stroke-width="1.4"/>
+<text x="874" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Поддержка</text>
+<rect x="874" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="991.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Identity</text>
+<rect x="874" y="268" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="991.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Moderation</text>
+<rect x="874" y="308" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="991.0" y="329.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Messaging</text>
+<rect x="874" y="348" width="234" height="32" rx="4" fill="#ffffff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="991.0" y="369.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Notifications</text>
+<path d="M580 416 V452" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="591" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#52645b">Внешние зависимости</text>
+<rect x="20" y="454" width="1120" height="151" rx="4" fill="#f5f6f2" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="40" y="480" font-size="16" font-weight="600" text-anchor="start" fill="#225d49">Хранилища и внешние компоненты</text>
+<rect x="40" y="495" width="200" height="78" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="140.0" y="531.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">ML Inference</text>
+<text x="140.0" y="550.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">AI Matching</text>
+<rect x="256" y="495" width="200" height="78" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="356.0" y="531.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Vector Storage</text>
+<text x="356.0" y="550.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">AI Matching</text>
+<rect x="472" y="495" width="200" height="78" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="572.0" y="531.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Object Storage</text>
+<text x="572.0" y="550.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Media</text>
+<rect x="688" y="495" width="200" height="78" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="788.0" y="531.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Payment Provider</text>
+<text x="788.0" y="550.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Rewards</text>
+<rect x="904" y="495" width="200" height="78" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="1004.0" y="531.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Email Provider</text>
+<text x="1004.0" y="550.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Notifications</text>
+<text x="580" y="593" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Подписи под компонентами — использующие их модули; внутренние связи приведены в таблице.</text>
+</g></svg>

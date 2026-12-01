@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#52645b"/></marker></defs>
+<rect width="1080" height="565" fill="#fafaf7"/>
+<g font-family="Arial, DejaVu Sans, sans-serif" fill="#24312a">
+<rect x="40" y="18" width="250" height="55" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="165.0" y="50.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Мобильный / веб-клиент</text>
+<path d="M165 73 V125" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="177" y="105" font-size="12" font-weight="400" text-anchor="start" fill="#52645b">HTTPS</text>
+<rect x="40" y="125" width="445" height="195" rx="4" fill="#eef2ed" stroke="#48735c" stroke-width="1.4"/>
+<text x="57" y="153" font-size="18" font-weight="600" text-anchor="start" fill="#225d49">Application node</text>
+<rect x="62" y="173" width="401" height="110" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="262.5" y="225.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Backend — модульный монолит</text>
+<text x="262.5" y="244.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Включая AI Matching и фоновые задания</text>
+<rect x="650" y="125" width="390" height="195" rx="4" fill="#eef2ed" stroke="#48735c" stroke-width="1.4"/>
+<text x="667" y="153" font-size="18" font-weight="600" text-anchor="start" fill="#225d49">Inference node</text>
+<rect x="672" y="173" width="346" height="110" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="845.0" y="225.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">ML Inference</text>
+<text x="845.0" y="244.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Внутренний API · модель · CPU/GPU</text>
+<path d="M485 220 H650" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="568" y="204" font-size="13" font-weight="400" text-anchor="middle" fill="#52645b">Приватная сеть</text>
+<text x="568" y="239" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">HTTP API</text>
+<path d="M165 320 V385" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="178" y="356" font-size="12" font-weight="400" text-anchor="start" fill="#52645b">Доступ к данным</text>
+<path d="M370 320 V350 H810 V385" fill="none" stroke="#52645b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="591" y="341" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Внешние API</text>
+<rect x="40" y="385" width="540" height="140" rx="4" fill="#f5f6f2" stroke="#9daaa1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="56" y="410" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Хранилища · размещение не зафиксировано</text>
+<rect x="55" y="435" width="165" height="61" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="137.5" y="462.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Business DB</text>
+<text x="137.5" y="481.5" font-size="12" font-weight="400" text-anchor="middle" fill="#52645b">Данные и задания</text>
+<rect x="230" y="435" width="160" height="61" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="310.0" y="470.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Vector Storage</text>
+<rect x="400" y="435" width="165" height="61" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="482.5" y="470.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Object Storage</text>
+<rect x="630" y="385" width="410" height="140" rx="4" fill="#f5f6f2" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="646" y="410" font-size="15" font-weight="600" text-anchor="start" fill="#225d49">Внешние провайдеры</text>
+<rect x="645" y="435" width="185" height="61" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="737.5" y="470.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Payment Provider</text>
+<rect x="840" y="435" width="185" height="61" rx="4" fill="#fff" stroke="#9daaa1" stroke-width="1.4"/>
+<text x="932.5" y="470.5" font-size="17" font-weight="600" text-anchor="middle" fill="#24312a">Email Provider</text>
+<text x="540" y="550" font-size="13" font-weight="400" text-anchor="middle" fill="#52645b">Стрелки — связи на уровне развёртывания, а не обращения отдельных модулей.</text>
+</g></svg>
