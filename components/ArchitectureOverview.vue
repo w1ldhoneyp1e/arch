@@ -1,15 +1,15 @@
 <script setup lang="ts">
 defineProps<{ kind: 'ai' | 'logical' | 'deployment' }>()
 const groups = [
-  { title: 'Поиск', names: ['Pet Search', 'Search Activity', 'Geo Search'] },
+  { title: 'Питомцы и поиск', names: ['Pet', 'Search', 'Geo'] },
   { title: 'Идентификация', names: ['AI Matching', 'Media'] },
   { title: 'Финансирование', names: ['Advertising', 'Funding Campaigns', 'Rewards'] },
   { title: 'Поддержка', names: ['Identity', 'Moderation', 'Messaging', 'Notifications'] },
 ]
 const aiNodes = [
-  { x: 30, y: 65, title: 'Pet Search', desc: 'Задания на индексацию' },
+  { x: 30, y: 65, title: 'Pet', desc: 'Задания на индексацию' },
   { x: 310, y: 65, title: 'Media', desc: 'Фото для индексации' },
-  { x: 30, y: 225, title: 'Geo Search', desc: 'Географические признаки' },
+  { x: 30, y: 225, title: 'Geo', desc: 'Географические признаки' },
   { x: 310, y: 225, title: 'Notifications', desc: 'Уведомление и email' },
 ]
 </script>

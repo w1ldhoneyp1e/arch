@@ -10,13 +10,13 @@
 <rect x="40" y="141" width="1080" height="39" rx="4" fill="#fff" stroke="#a7a9ab" stroke-width="1.4"/>
 <text x="580" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">API</text>
 <rect x="40" y="195" width="258" height="203" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="1.4"/>
-<text x="52" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#24272a">Поиск</text>
+<text x="52" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#24272a">Питомцы и поиск</text>
 <rect x="52" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#a7a9ab" stroke-width="1.4"/>
-<text x="169.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Pet Search</text>
+<text x="169.0" y="249.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Pet</text>
 <rect x="52" y="268" width="234" height="32" rx="4" fill="#ffffff" stroke="#a7a9ab" stroke-width="1.4"/>
-<text x="169.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Search Activity</text>
+<text x="169.0" y="289.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Search</text>
 <rect x="52" y="308" width="234" height="32" rx="4" fill="#ffffff" stroke="#a7a9ab" stroke-width="1.4"/>
-<text x="169.0" y="329.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Geo Search</text>
+<text x="169.0" y="329.0" font-size="17" font-weight="600" text-anchor="middle" fill="#24272a">Geo</text>
 <rect x="314" y="195" width="258" height="203" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="1.4"/>
 <text x="326" y="216" font-size="15" font-weight="600" text-anchor="start" fill="#24272a">Идентификация и медиа</text>
 <rect x="326" y="228" width="234" height="32" rx="4" fill="#ffffff" stroke="#a7a9ab" stroke-width="1.4"/>

@@ -6,14 +6,14 @@
 
 | Модуль | Взаимодействует с | Назначение |
 |---|---|---|
-| Pet Search | Moderation, Media, Rewards, Funding Campaigns, AI Matching, Messaging, Notifications | Публикация, фотографии, финансирование, индексация, связь участников, уведомления |
-| Search Activity | Pet Search, Geo Search, Notifications | Проверка состояния поиска, геоданные и уведомления |
-| Geo Search | Pet Search, Search Activity | Пространственные запросы по объявлениям и наблюдениям |
-| AI Matching | Media, Geo Search, Notifications; ML Inference, Vector Storage | Фотографии для индексации, географические признаки, совпадения и эмбеддинги |
+| Pet | Media, AI Matching, Geo | Профиль, фотографии, индексация, актуализация места проживания |
+| Search | Pet, Geo, Moderation, Media, Rewards, Funding Campaigns, Messaging, Notifications | Проверка принадлежности питомца, жизненный цикл поиска, наблюдения и территории, финансирование, находки, связь участников |
+| Geo | Пространственный индекс (логическая область Business DB) | Пространственные запросы, расстояния, GPS-проверка и признаки для AI; производные данные от Pet и Search |
+| AI Matching | Media, Geo, Notifications; ML Inference, Vector Storage | Фотографии для индексации, географические признаки, совпадения и эмбеддинги |
 | Messaging | Notifications | Уведомления о сообщениях |
 | Rewards | Funding Campaigns, Notifications; Payment Provider | Учёт резервов, выплаты и их результаты |
 | Advertising | Funding Campaigns | Связь рекламы и акций финансирования |
 | Media | Object Storage | Хранение фотографий |
 | Notifications | Email Provider | Доставка писем |
 
-Контракты не допускают прямой записи в чужие данные. Pet Search инициирует индексацию и актуализацию через AI Matching; обратного запроса за признаками профиля при поиске по фото нет. Подробные взаимодействия показаны в Process View и [фрагменте AI Matching](02-ai-logical.md).
+Контракты не допускают прямой записи в чужие данные. Pet инициирует индексацию и актуализацию через AI Matching; обратного запроса за признаками профиля при поиске по фото нет. Search проверяет принадлежность питомца через Pet и управляет всей активностью поиска. Geo получает пространственные данные от Pet и Search через контракты и не владеет бизнес-сущностями этих модулей. Способ актуализации производного индекса остаётся открытым. Подробные взаимодействия показаны в Process View и [фрагменте AI Matching](02-ai-logical.md).
