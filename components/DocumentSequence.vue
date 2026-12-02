@@ -25,6 +25,7 @@ const source = computed(() => {
     :source="source"
     :steps="steps"
     :intro="true"
+    collapse-inactive
     :outro="false"
     :show-controls="true"
     :show-step-number="false"
