@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="590" viewBox="0 0 1440 590" role="img" aria-labelledby="title desc">
+  <title id="title">C4 Container View — Where’s Fluffymon?</title>
+  <desc id="desc">Роли, приложения, логические хранилища и внешние системы.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#62666A"/>
+    </marker>
+    <g id="actor" fill="none" stroke="#24272A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cy="-26" r="11"/>
+      <path d="M0 -15 V17 M-19 -1 H19 M0 17 L-16 40 M0 17 L16 40"/>
+    </g>
+  </defs>
+  <style>
+    text { font-family: Manrope, 'DejaVu Sans', Arial, sans-serif; fill: #24272A; }
+    .boundary { fill: none; stroke: #A7A9AB; stroke-width: 1.6; stroke-dasharray: 8 6; }
+    .node { fill: #FFF; stroke: #777C80; stroke-width: 1.5; }
+    .primary { fill: #F2F2F2; stroke: #FA5D20; stroke-width: 2.2; }
+    .external { fill: #FFF; stroke: #A7A9AB; stroke-width: 1.5; }
+    .name { font-size: 22px; font-weight: 600; text-anchor: middle; }
+    .role { font-size: 20px; font-weight: 600; text-anchor: middle; }
+    .edge { fill: none; stroke: #62666A; stroke-width: 1.6; stroke-linejoin: round; marker-end: url(#arrow); }
+    .label { fill: #686E73; font-size: 18px; font-weight: 400; }
+  </style>
+  <rect width="1440" height="590" fill="#FFF"/>
+  <rect class="boundary" x="335" y="18" width="815" height="550" rx="4"/>
+  <text x="355" y="43" font-size="20" font-weight="600">Where’s Fluffymon?</text>
+  <!-- Roles and their use of the client. -->
+  <use href="#actor" x="100" y="74"/>
+  <text class="role" x="100" y="138">Владелец</text>
+  <path class="edge" d="M145 74 H305 L380 240"/>
+  <text class="label" x="225" y="63" text-anchor="middle">Ищет питомца</text>
+  <use href="#actor" x="100" y="208"/>
+  <text class="role" x="100" y="272">Участник поиска</text>
+  <path class="edge" d="M145 208 H305 L380 265"/>
+  <text class="label" x="225" y="197" text-anchor="middle">Помогает искать</text>
+  <use href="#actor" x="100" y="342"/>
+  <text class="role" x="100" y="406">Рекламодатель</text>
+  <path class="edge" d="M145 342 H305 L380 295"/>
+  <text class="label" x="225" y="331" text-anchor="middle">Ведёт акции</text>
+  <use href="#actor" x="100" y="476"/>
+  <text class="role" x="100" y="540">Модератор</text>
+  <path class="edge" d="M145 476 H305 L380 320"/>
+  <text class="label" x="225" y="465" text-anchor="middle">Модерирует</text>
+  <!-- Calls between containers and external systems. -->
+  <path class="edge" d="M590 280 H735"/>
+  <path class="edge" d="M870 225 V132"/>
+  <path class="edge" d="M1005 250 H1190"/>
+  <path class="edge" d="M1005 310 H1100 V360 H1190"/>
+  <path class="edge" d="M780 335 V380 H490 V449"/>
+  <path class="edge" d="M855 335 V405 H755 V449"/>
+  <path class="edge" d="M950 335 V415 H1020 V449"/>
+  <!-- Containers and external software systems. -->
+  <rect class="node" x="380" y="225" width="210" height="110" rx="4"/>
+  <text class="name" x="485" y="288">Клиент</text>
+  <rect class="primary" x="735" y="225" width="270" height="110" rx="4"/>
+  <text class="name" x="870" y="288">Business Application</text>
+  <rect class="node" x="735" y="52" width="270" height="80" rx="4"/>
+  <text class="name" x="870" y="100">ML Inference</text>
+  <rect class="node" x="380" y="449" width="220" height="78" rx="4"/>
+  <text class="name" x="490" y="496">Business DB</text>
+  <rect class="node" x="645" y="449" width="220" height="78" rx="4"/>
+  <text class="name" x="755" y="496">Vector Storage</text>
+  <rect class="node" x="910" y="449" width="220" height="78" rx="4"/>
+  <text class="name" x="1020" y="496">Object Storage</text>
+  <rect class="external" x="1190" y="212" width="240" height="76" rx="4"/>
+  <text class="name" x="1310" y="258">Payment Provider</text>
+  <rect class="external" x="1190" y="322" width="240" height="76" rx="4"/>
+  <text class="name" x="1310" y="368">Email Provider</text>
+</svg>
